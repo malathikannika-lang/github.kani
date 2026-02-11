@@ -1,0 +1,9 @@
+print("PhonePe Balance Check")
+stored_balance = 10000
+upi_pin = input("Enter your UPI PIN: ")
+if upi_pin == "1234":
+    print("Checking balance...")
+    print("Your Account Balance is: ₹", stored_balance)
+else:
+    print("Invalid UPI PIN")
+
